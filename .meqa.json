@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "projectName": "tfm-portal",
+  "testsDir": "tests",
+  "pagesDir": "pages",
+  "prdDir": "docs/prd",
+  "runner": "ferridriver",
+  "retries": 1,
+  "defaultHeaded": true,
+  "traceMode": "on-first-retry",
+  "activeEnvProfile": "staging",
+  "envProfilesMeta": [
+    {
+      "name": "Staging",
+      "slug": "staging",
+      "baseUrlTemplate": "https://stg-corporate-operational.bluebird.id/",
+      "variableKeys": [
+        {
+          "key": "SUPERADMIN_EMAIL",
+          "isSecret": true
+        },
+        {
+          "key": "INVALID_EMAIL",
+          "isSecret": true
+        },
+        {
+          "key": "INVALID_PASSWORD",
+          "isSecret": true
+        },
+        {
+          "key": "SUPERADMIN_PASSWORD",
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "storageStatePath": ".auth/storageState.json"
+}
