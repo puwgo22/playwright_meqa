@@ -5,3 +5,7 @@ storageState.json
 .auth/
 playwright-report/
 test-results/
+
+.ferridriver/
+docs/prd/
+.meqa.json
